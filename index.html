@@ -105,14 +105,14 @@ h1,h2,p,dl,dd{margin:0}
 (function () {
 'use strict';
 
-var VERSION = 'v4';
+var VERSION = 'v5';
 // 배포 ID를 코드에 고정하고 싶을 때만 입력 (비워두면 설정 화면에서 입력한 값 사용)
 var DEFAULT_GAS_ID = 'AKfycbwLFxESvZemG28BPwnLsJ7Hi4EwkEHq0vTEBwjvJniQd5V3aGmX_TiiYlypJnnr1MxZ';
 var DEFAULT_CODES = [{ c: '005930', n: '삼성전자' }, { c: '000660', n: 'SK하이닉스' }];
 var INTERVALS = [3, 5, 10, 30];
 var MAX_CODES = 12;
 // 내 수익: 매수일 종가로 해당 수량을 산 것으로 계산 (화면의 '매수 내역 수정'에서 변경)
-var DEFAULT_HOLDS = [{ c: '005930', date: '2020-04-17', qty: 100 }, { c: '000660', date: '2020-04-17', qty: 60 }];
+var DEFAULT_HOLDS = [{ c: '005930', date: '2020-04-17', qty: 100 }, { c: '000660', date: '2020-04-17', qty: 100 }];
 var MAX_HOLDS = 8;
 var IDLE_SEC = 60;          // 장이 모두 닫혔을 때 갱신 주기
 var CHART_SEC = 60;
